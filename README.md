@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on github, facebook , linkedIn , youtube
 - 📫 How to reach me ...
 - 😄 Pronouns: Pronouns? What should i fill here LOL!
-- ⚡ Fun fact: my age is 10+
+- ⚡ Fun fact: my age is 14+
 
 <!---
 Chandansharamcs/Chandansharamcs is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
