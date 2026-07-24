@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @Chandansharamcs
+- 👋 Hi, I’m @Chandansharamcs aka Techcraftor
 - 👀 I’m interested in coding and ethical hacking
-- 🌱 I’m currently learning decent school
-- 💞️ I’m looking to collaborate on github, facebook , linkedIn , youtube
+- 🌱 I’m currently learning at Decent School
+- 💞️ I’m looking to collaborate on GitHub, Facebook, LinkedIn, YouTube
 - 📫 How to reach me ...
 - 😄 Pronouns: Pronouns? What should i fill here LOL!
 - ⚡ Fun fact: my age is 14+
